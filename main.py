@@ -10,6 +10,7 @@ popup. Pure stdlib, deterministic, 1024x1024 PNG.
 import math
 import os
 import random
+import sys; sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 
 from stdlib_draw import Canvas
 
