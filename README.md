@@ -1,14 +1,17 @@
-# cat-on-keyboard-deny
-
 [![make.fun · u-jackxyz72-deny-everything-the-cat-on-the-keyboard-ffa826e7](https://make.fun/badge/u-jackxyz72-deny-everything-the-cat-on-the-keyboard-ffa826e7.svg)](https://make.fun/bounty/u-jackxyz72-deny-everything-the-cat-on-the-keyboard-ffa826e7?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-deny-everything-the-cat-on-the-keyboard-ffa826e7)
 [![rank](https://make.fun/badge/u-jackxyz72-deny-everything-the-cat-on-the-keyboard-ffa826e7/tungviperls-rgb/cat-on-keyboard-deny/rank.svg)](https://make.fun/bounty/u-jackxyz72-deny-everything-the-cat-on-the-keyboard-ffa826e7/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-deny-everything-the-cat-on-the-keyboard-ffa826e7)
 [![reward](https://make.fun/badge/u-jackxyz72-deny-everything-the-cat-on-the-keyboard-ffa826e7/tungviperls-rgb/cat-on-keyboard-deny/reward.svg)](https://make.fun/bounty/u-jackxyz72-deny-everything-the-cat-on-the-keyboard-ffa826e7?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-deny-everything-the-cat-on-the-keyboard-ffa826e7)
 
-A big orange tabby sprawled across a keyboard, caught mid-crime: wide
-innocent eyes, one paw raised in a "who, me?" shrug, the other paw still
-planted on a glowing depressed key, a tilted halo slipping overhead, and
-the monitor behind it glowing with pages of gibberish — plus the popup
-that gives the game away: EMAIL SENT! TO: EVERYONE (482).
+# cat-on-keyboard-deny (v2)
+
+A huge orange tabby caught red-pawed on the keyboard: airplane ears,
+guilty side-eye glancing away from the crime, one paw raised in a
+"not me" stop gesture with pink pads to camera, the other stretched
+into the foreground still pressing a glowing red ENTER key. Behind it
+the monitor glows with pages of gibberish and the popup that gives the
+game away: EMAIL SENT! TO: EVERYONE. A slipped halo, sweat drops, a
+popped-off keycap and a paw-print trail across the keys complete the
+denial — "MEOW?"
 
 Entered in the make.fun bounty
 [Deny Everything: The Cat on the Keyboard](https://make.fun/bounty/u-jackxyz72-deny-everything-the-cat-on-the-keyboard-ffa826e7).
